@@ -1,0 +1,18 @@
+# Personal documents (CV, LinkedIn export, diplomas, references) — keep local by default
+documents/cv/*
+documents/linkedin/*
+documents/diplomas/*
+documents/references/*
+documents/applications/*
+!documents/**/.gitkeep
+
+# Generated output
+job_scraper/
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# OS / editor cruft
+.DS_Store
